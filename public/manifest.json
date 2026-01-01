@@ -1,0 +1,25 @@
+{
+  "name": "Stars, Stripes & Swallys",
+  "short_name": "Swallys",
+  "description": "Community tool for Scottish football fans traveling to the 2026 World Cup",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#004B91",
+  "theme_color": "#004B91",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+

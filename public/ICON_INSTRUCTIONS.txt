@@ -1,0 +1,25 @@
+ICON FILES NEEDED:
+==================
+
+Place these two files in this directory (public/):
+
+1. icon-192.png
+   - Size: 192 x 192 pixels
+   - Format: PNG
+   - Square image
+
+2. icon-512.png
+   - Size: 512 x 512 pixels
+   - Format: PNG
+   - Square image
+
+These icons will appear when users install the PWA on their phones.
+
+To create them:
+- Use your Scotland World Cup logo/emblem
+- Resize to the required dimensions
+- Make sure images are square
+- Save as PNG format
+
+See CREATE_ICONS_GUIDE.md for detailed instructions.
+
